@@ -1,0 +1,1 @@
+Este projeto tem como finalidade obter dados de requisição de usuários em determinados resources, a fim de obter com esses dados estatísticas e extrair gráficos que possam ajudar clientes a mapear melhor seus sistemas.
